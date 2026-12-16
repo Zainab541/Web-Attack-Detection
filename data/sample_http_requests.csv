@@ -1,0 +1,11 @@
+Method,Host,URI,Payload
+GET,localhost:8080,/tienda1/index.jsp,
+GET,localhost:8080,/tienda1/publico/anadir.jsp,id=1&nombre=Jam%F3n+Ib%E9rico&precio=39&cantidad=2&B1=A%F1adir+al+carrito
+POST,localhost:8080,/tienda1/publico/autenticar.jsp,modo=entrar&login=maria&pwd=tienda2026&remember=on&B1=Entrar
+GET,localhost:8080,/tienda1/publico/anadir.jsp,"id=2&nombre=Jam%F3n+Ib%E9rico&precio=85&cantidad='; DROP TABLE usuarios; SELECT * FROM datos WHERE nombre LIKE '%"
+POST,localhost:8080,/tienda1/publico/pagar.jsp,"modo=insertar&precio=9085<script>alert('XSS')</script>&B1=Pasar+por+caja"
+GET,localhost:8080,/tienda1/publico/vaciar.jsp,B2=Vaciar+carrito%0D%0ASet-cookie%3A+Tamper%3D123456
+POST,localhost:8080,/tienda1/publico/autenticar.jsp,modoA=entrar&login=bateman&pwd=crucijada&remember=off&B1=Entrar
+GET,localhost:8080,/tienda1/publico/caracteristicas.jsp,id=../../etc/passwd
+GET,localhost:8080,/asf-logo-wide.gif~,
+POST,localhost:9090,/tienda1/miembros/editar.jsp,"modo=registro&login=test' OR '1'='1&password=abc123&nombre=Ali&email=ali@example.com"
